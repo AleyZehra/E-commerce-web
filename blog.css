@@ -1,0 +1,145 @@
+/* Similar structure reused for Blog page */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff0f5;
+}
+
+/* Navbar (same as before) */
+.navbar {
+  background-color: #ffe3ec;
+  padding: 15px 20px;
+}
+.navbar .container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo a {
+  font-size: 24px;
+  color: #d6336c;
+  font-weight: bold;
+  text-decoration: none;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+.nav-links a:hover,
+.nav-links .active {
+  color: #d6336c;
+  font-weight: bold;
+}
+/* Search bar */
+.search-bar {
+  display: flex;
+  gap: 5px;
+  margin-top: 10px;
+}
+.search-bar input {
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+.search-bar button {
+  padding: 6px 12px;
+  background-color: #d6336c;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* ... previous CSS remains the same up to button hover ... */
+.search-bar button:hover {
+  background-color: #b02a50;
+}
+
+/* Blog Section */
+.blog {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.blog h1 {
+  font-size: 2.5rem;
+  color: #d6336c;
+  margin-bottom: 30px;
+}
+
+.blog-posts {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.post {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.post h3 {
+  color: #d6336c;
+  margin-bottom: 10px;
+}
+
+.post p {
+  color: #555;
+  font-size: 1rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #ffe3ec;
+  color: #333;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .search-bar {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .search-bar input,
+  .search-bar button {
+    width: 100%;
+  }
+
+  .blog h1 {
+    font-size: 2rem;
+  }
+
+  .post p {
+    font-size: 0.95rem;
+  }
+}
